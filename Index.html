@@ -1,0 +1,75 @@
+<!DOCTYPE HTML>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stay For Kopi</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+  <div class="banner">
+    <div class="Warp_banner"><img src="icon/Logo.png" alt="Logo" id="Logo"></div>
+    <div class="Warp_banner">
+      <p>Follow Us</p>
+      <img src="icon/Ig.png" alt="Ig" id="Ig">
+      <p>@Stayfor_kopi</p>
+    </div>
+  </div>
+  <hr>
+  <h2 class="toggle">Black Coffee</h2>
+  <div id="black-menu" class="menu hidden"></div>
+  <h2 class="toggle">Milk Coffee</h2>
+  <div id="milk-menu" class="menu hidden"></div>
+  <h2 class="toggle">Non Coffee</h2>
+  <div id="non-menu" class="menu hidden"></div>
+  <h2 class="toggle">Signature Mix</h2>
+  <div id="mix-menu" class="menu hidden"></div>
+  
+  <div id="popup" class="hidden">
+    <div class="fixed">
+      <h3 id="popup-name"></h3>
+      <select id="beans" class="select">
+        <option>Arabica</option>
+        <option>Robusta</option>
+      </select>
+      <select id="sweet" class="select">
+        <option>Non-Sugar</option>
+        <option>Less-Sugar</option>
+        <option>Regular-Sugar</option>
+        <option>Extra-Sugar</option>
+      </select>
+      <div id="fixed">
+        <p>QTY:</p>
+        <button onclick="minusQty()"  class="qty-button">-</button>
+        <span id="qty">1</span>
+        <button onclick="plusQty()" class="qty-button">+</button>
+        <button onclick="addToCart()" class="next_pop">Pesan</button>
+        <button onclick="closePopup()" class="next_pop">Cancel</button>
+      </div>
+    </div>
+  </div>
+  <div id="cart"></div>
+  <div id="payment-popup" class="hidden">
+    <div id="fixed" class="final-pay">
+      <hr>
+      <h3>Pilih Pembayaran</h3>
+      <button onclick="payCash()">Cash</button>
+      <button onclick="payQRIS()">QRIS</button>
+      <button onclick="closePayment()">Cancel</button>
+   </div>
+  </div>
+  <div id="qris-popup" class="hidden">
+    <hr>
+    <div>
+     <h3>Scan QRIS</h3>
+     <img src="icon/IMG_QR.jpg" alt="QRIS" style="width:100%">
+     <br><br>
+     <button onclick="qrisPaid()" class="qrispaid">Sudah</button>
+     <button onclick="closeQRIS()" class="qrispaid">Close</button>
+   </div>
+  </div>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>
